@@ -1,10 +1,10 @@
-457ab8e2f299807c9f4f80425eeae796 *DESCRIPTION
+fe245c406867aa423fb304b0f4d69807 *DESCRIPTION
 c8f8b7ab7fd992ccb09188dbea9b31e5 *NAMESPACE
-50ee3e043fb976a1d9ffe370513ce006 *R/findn.R
+56fb3cea992c634be0c37fcef223a54a *R/findn.R
 a04eec2f94bd84cff1ec8bff56d9760c *R/findn_maruo.R
 d73fa554f6d308725b44aea43bec43f1 *R/helper.R
-923590c87d7b51cadc2b22f0ad6c6e5b *R/plot.findn.R
-ddbea4f0a7b326c227c0623395cf6a33 *R/print.findn.R
+c1e81acee28a17b2ff40ccca7adf3ca8 *R/plot.findn.R
+73189764ad40bd703809536cc0a31bf4 *R/print.findn.R
 5b0359437fccc1d20eb0101264f4dc8e *README.md
 97a1ba9c83d4182f3efa3b3df1f757d4 *man/findn.Rd
 01761a920761749b74b463079337d2ab *man/findn_maruo.Rd
@@ -15,4 +15,4 @@ ab652a712077edeb7d3120b515a41bda *man/plot.findn.Rd
 0fd1b0bac37e13e573ebe2204a51a74d *tests/testthat/test-findn_maruo.R
 d6e0c0229603ce1944c90a4f6a764030 *tests/testthat/test-helper.R
 eea09a6a6b6fb59c3514a37641e5d5e8 *tests/testthat/test-plot.findn.R
-8417161bb32e23110beab6a4a580e7c6 *tests/testthat/test-print.findn.R
+9ff83093da9b74a1c35c015bf423f05f *tests/testthat/test-print.findn.R
